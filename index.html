@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Humanitales — The Book of Human History</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== COVER (shown before book opens) ===== -->
+  <div id="cover" role="button" tabindex="0" aria-label="Open the book">
+    <div class="cover-texture"></div>
+    <div class="cover-content">
+      <div class="cover-ornament">✦</div>
+      <h1>Humanitales</h1>
+      <p class="cover-subtitle">A Book of Human History</p>
+      <p class="cover-pages">100 Pages · From 400,000 BC to Today</p>
+      <div class="cover-cta">Open the Book</div>
+    </div>
+    <div class="cover-spine-detail"></div>
+  </div>
+
+  <!-- ===== BOOK ===== -->
+  <div id="book" aria-hidden="true">
+
+    <!-- Spine -->
+    <div class="spine">
+      <span class="spine-title">Humanitales</span>
+    </div>
+
+    <!-- LEFT PAGE — Table of contents / filter -->
+    <div class="book-page left-page" role="complementary" aria-label="Table of contents">
+      <div class="page-inner">
+
+        <div class="chapter-label">Table of Contents</div>
+
+        <!-- Filter -->
+        <div id="filter-bar" role="navigation" aria-label="Filter by type"></div>
+
+        <!-- Index list -->
+        <div id="toc-list" role="listbox" aria-label="History entries"></div>
+
+        <!-- Page counter -->
+        <div class="page-footer-label left">I</div>
+      </div>
+    </div>
+
+    <!-- RIGHT PAGE — Entry detail -->
+    <div class="book-page right-page" role="main" aria-label="Entry detail" aria-live="polite">
+      <div class="page-inner" id="entry-content">
+        <!-- Filled by JS -->
+        <div class="entry-placeholder">
+          <span>←</span>
+          <p>Select an entry to read</p>
+        </div>
+      </div>
+      <div class="page-footer-label right" id="right-page-num"></div>
+    </div>
+
+    <!-- Page-turn shadow -->
+    <div class="page-turn-shadow"></div>
+
+  </div>
+
+  <!-- ===== PROGRESS BAR ===== -->
+  <div id="progress-bar-wrap" aria-hidden="true">
+    <div class="progress-track">
+      <div id="progress-fill"></div>
+      <div id="progress-thumb" role="slider" aria-label="Reading progress" aria-valuenow="0" aria-valuemin="1" aria-valuemax="100" tabindex="0"></div>
+    </div>
+    <div id="progress-labels">
+      <span id="progress-current">—</span>
+      <span id="progress-total">of 100 pages</span>
+    </div>
+  </div>
+
+  <!-- ===== PREV / NEXT NAV (mobile + keyboard) ===== -->
+  <div id="page-nav" aria-label="Page navigation">
+    <button id="btn-prev" aria-label="Previous entry" disabled>&#8592;</button>
+    <button id="btn-next" aria-label="Next entry" disabled>&#8594;</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,802 @@
+[
+  {
+    "page": 1,
+    "emoji": "🧬",
+    "title": "Early Human Evolution",
+    "year": "300,000 BC",
+    "type": "Science",
+    "description": "Early Homo sapiens emerge in Africa, marking the dawn of our species. These early humans share traits with modern humans but live in small nomadic groups."
+  },
+  {
+    "page": 2,
+    "emoji": "🔥",
+    "title": "Control of Fire",
+    "year": "400,000 BC",
+    "type": "Innovation",
+    "description": "Early humans learn to control and produce fire, revolutionizing survival by enabling warmth, cooking, and protection from predators."
+  },
+  {
+    "page": 3,
+    "emoji": "🗣️",
+    "title": "Development of Language",
+    "year": "100,000 BC",
+    "type": "Culture",
+    "description": "Homo sapiens develop complex spoken language, enabling advanced communication, storytelling, and the transmission of knowledge across generations."
+  },
+  {
+    "page": 4,
+    "emoji": "🚶",
+    "title": "Out of Africa Migration",
+    "year": "70,000 BC",
+    "type": "Discovery",
+    "description": "Modern humans begin migrating out of Africa, gradually spreading across the Middle East, Asia, Europe, and eventually the entire globe."
+  },
+  {
+    "page": 5,
+    "emoji": "🎨",
+    "title": "Cave Art and Symbolic Thought",
+    "year": "40,000 BC",
+    "type": "Culture",
+    "description": "Humans create cave paintings in Europe and Asia, reflecting the emergence of symbolic thinking, spirituality, and artistic expression."
+  },
+  {
+    "page": 6,
+    "emoji": "🪃",
+    "title": "Advanced Tool Making",
+    "year": "30,000 BC",
+    "type": "Innovation",
+    "description": "Hunter-gatherer societies develop refined stone tools, bows, and spears, dramatically improving hunting efficiency and survival rates."
+  },
+  {
+    "page": 7,
+    "emoji": "🐾",
+    "title": "Domestication of Dogs",
+    "year": "15,000 BC",
+    "type": "Science",
+    "description": "Wolves are domesticated by humans, becoming the first domestic animals and invaluable hunting and companionship partners."
+  },
+  {
+    "page": 8,
+    "emoji": "🌾",
+    "title": "Agricultural Revolution",
+    "year": "10,000 BC",
+    "type": "Innovation",
+    "description": "Humans in the Fertile Crescent begin cultivating crops like wheat and barley, transitioning from nomadic life to permanent settlements."
+  },
+  {
+    "page": 9,
+    "emoji": "🐄",
+    "title": "Domestication of Livestock",
+    "year": "9,000 BC",
+    "type": "Science",
+    "description": "Cattle, sheep, and goats are domesticated across the Middle East and Asia, providing stable food sources and enabling pastoral economies."
+  },
+  {
+    "page": 10,
+    "emoji": "🏘️",
+    "title": "First Permanent Settlements",
+    "year": "8,000 BC",
+    "type": "Civilization",
+    "description": "Early towns like Jericho emerge as agriculture allows communities to settle permanently, laying the foundation for urban civilization."
+  },
+  {
+    "page": 11,
+    "emoji": "🏺",
+    "title": "Invention of Pottery",
+    "year": "7,000 BC",
+    "type": "Innovation",
+    "description": "Humans begin crafting clay pottery for storing food and water, enabling better food preservation and trade across settlements."
+  },
+  {
+    "page": 12,
+    "emoji": "🧵",
+    "title": "Weaving and Textile Production",
+    "year": "6,000 BC",
+    "type": "Innovation",
+    "description": "Early civilizations develop looms and weaving techniques, producing textiles from flax and wool that transform clothing and trade."
+  },
+  {
+    "page": 13,
+    "emoji": "⚙️",
+    "title": "Invention of the Wheel",
+    "year": "3,500 BC",
+    "type": "Innovation",
+    "description": "The wheel is invented in Mesopotamia, revolutionizing transportation, pottery, and eventually becoming a cornerstone of mechanical technology."
+  },
+  {
+    "page": 14,
+    "emoji": "📜",
+    "title": "Invention of Writing",
+    "year": "3,200 BC",
+    "type": "Culture",
+    "description": "Sumerians in Mesopotamia develop cuneiform script, the world's first writing system, enabling record-keeping, laws, and literature."
+  },
+  {
+    "page": 15,
+    "emoji": "🏛️",
+    "title": "Rise of Mesopotamian Civilization",
+    "year": "3,100 BC",
+    "type": "Civilization",
+    "description": "City-states like Ur and Uruk flourish in Mesopotamia with organized governments, trade networks, temples, and social hierarchies."
+  },
+  {
+    "page": 16,
+    "emoji": "🛕",
+    "title": "Indus Valley Civilization",
+    "year": "3,000 BC",
+    "type": "Civilization",
+    "description": "The Harappan civilization thrives in the Indus Valley with advanced urban planning, drainage systems, and long-distance trade."
+  },
+  {
+    "page": 17,
+    "emoji": "🔺",
+    "title": "Construction of the Egyptian Pyramids",
+    "year": "2,560 BC",
+    "type": "Civilization",
+    "description": "The Great Pyramid of Giza is built under Pharaoh Khufu, demonstrating extraordinary engineering and the power of the Egyptian state."
+  },
+  {
+    "page": 18,
+    "emoji": "⚖️",
+    "title": "Code of Hammurabi",
+    "year": "1,754 BC",
+    "type": "Politics",
+    "description": "Babylonian king Hammurabi establishes one of the world's earliest written legal codes, introducing the concept of codified justice."
+  },
+  {
+    "page": 19,
+    "emoji": "🔱",
+    "title": "Bronze Age Empires",
+    "year": "1,700 BC",
+    "type": "Civilization",
+    "description": "Bronze Age empires including the Hittites, Egyptians, and Mycenaeans compete and trade across the ancient world, shaping early geopolitics."
+  },
+  {
+    "page": 20,
+    "emoji": "🔤",
+    "title": "Development of the Alphabet",
+    "year": "1,050 BC",
+    "type": "Culture",
+    "description": "Phoenicians develop the first widely used alphabet, simplifying writing from hundreds of symbols to around 22 letters and enabling mass literacy."
+  },
+  {
+    "page": 21,
+    "emoji": "🏹",
+    "title": "Iron Age Begins",
+    "year": "1,200 BC",
+    "type": "Innovation",
+    "description": "Ironworking spreads across Europe, Asia, and Africa, replacing bronze with stronger tools and weapons that reshape economies and warfare."
+  },
+  {
+    "page": 22,
+    "emoji": "🌸",
+    "title": "Zhou Dynasty and Confucianism",
+    "year": "770 BC",
+    "type": "Culture",
+    "description": "China's Zhou Dynasty sees the rise of Confucius and philosophical traditions that shape Chinese society and governance for millennia."
+  },
+  {
+    "page": 23,
+    "emoji": "🏟️",
+    "title": "Ancient Olympic Games",
+    "year": "776 BC",
+    "type": "Culture",
+    "description": "The first Olympic Games are held in Olympia, Greece, uniting rival city-states in athletic competition and celebrating human achievement."
+  },
+  {
+    "page": 24,
+    "emoji": "🏛️",
+    "title": "Birth of Democracy in Athens",
+    "year": "508 BC",
+    "type": "Politics",
+    "description": "Athenian statesman Cleisthenes introduces democratic reforms, creating the world's first democratic government and inspiring political systems to come."
+  },
+  {
+    "page": 25,
+    "emoji": "🧘",
+    "title": "Founding of Major World Religions",
+    "year": "500 BC",
+    "type": "Culture",
+    "description": "The Axial Age sees the simultaneous emergence of Buddhism, Jainism, Zoroastrianism, and major Greek philosophy, reshaping human spirituality."
+  },
+  {
+    "page": 26,
+    "emoji": "📐",
+    "title": "Greek Golden Age of Science",
+    "year": "450 BC",
+    "type": "Science",
+    "description": "Greek thinkers like Socrates, Plato, Aristotle, and Pythagoras lay the foundations of philosophy, mathematics, and natural science."
+  },
+  {
+    "page": 27,
+    "emoji": "⚔️",
+    "title": "Conquests of Alexander the Great",
+    "year": "334 BC",
+    "type": "War",
+    "description": "Alexander the Great builds a vast empire from Greece to India, spreading Hellenistic culture and connecting the ancient world."
+  },
+  {
+    "page": 28,
+    "emoji": "🐘",
+    "title": "Maurya Empire and Ashoka",
+    "year": "268 BC",
+    "type": "Civilization",
+    "description": "Emperor Ashoka rules the Maurya Empire and embraces Buddhism, promoting peace, religious tolerance, and welfare across South Asia."
+  },
+  {
+    "page": 29,
+    "emoji": "🏯",
+    "title": "Construction of the Great Wall of China",
+    "year": "221 BC",
+    "type": "Civilization",
+    "description": "Emperor Qin Shi Huang unifies China and begins the Great Wall, a monumental defensive structure symbolizing Chinese civilization's strength."
+  },
+  {
+    "page": 30,
+    "emoji": "🦅",
+    "title": "Rise of the Roman Republic",
+    "year": "509 BC",
+    "type": "Politics",
+    "description": "Rome establishes a republic with elected senators and consuls, developing legal systems and governance structures that influence the modern world."
+  },
+  {
+    "page": 31,
+    "emoji": "🛣️",
+    "title": "Roman Engineering and Infrastructure",
+    "year": "100 BC",
+    "type": "Innovation",
+    "description": "Rome constructs vast road networks, aqueducts, and public buildings across its empire, setting engineering standards for centuries."
+  },
+  {
+    "page": 32,
+    "emoji": "✝️",
+    "title": "Rise of Christianity",
+    "year": "30 AD",
+    "type": "Culture",
+    "description": "The teachings of Jesus of Nazareth spark the Christian faith, which spreads across the Roman Empire and eventually becomes a global religion."
+  },
+  {
+    "page": 33,
+    "emoji": "📚",
+    "title": "Library of Alexandria",
+    "year": "300 AD",
+    "type": "Culture",
+    "description": "The ancient Library of Alexandria serves as the world's greatest repository of knowledge, housing scrolls from across the ancient world."
+  },
+  {
+    "page": 34,
+    "emoji": "🌍",
+    "title": "Silk Road Trade Network",
+    "year": "100 AD",
+    "type": "Discovery",
+    "description": "The Silk Road connects China, Central Asia, Persia, and Rome, enabling the exchange of goods, ideas, religions, and technologies."
+  },
+  {
+    "page": 35,
+    "emoji": "🏚️",
+    "title": "Fall of the Western Roman Empire",
+    "year": "476 AD",
+    "type": "Civilization",
+    "description": "The Western Roman Empire collapses under pressure from migrating tribes, marking the end of antiquity and the beginning of the Middle Ages."
+  },
+  {
+    "page": 36,
+    "emoji": "☪️",
+    "title": "Rise of Islam",
+    "year": "622 AD",
+    "type": "Culture",
+    "description": "The Prophet Muhammad founds Islam in Arabia, and the faith spreads rapidly across the Middle East, North Africa, and Asia."
+  },
+  {
+    "page": 37,
+    "emoji": "🔭",
+    "title": "Islamic Golden Age",
+    "year": "800 AD",
+    "type": "Science",
+    "description": "Islamic scholars in Baghdad advance mathematics, astronomy, medicine, and philosophy, preserving and expanding upon Greek and Persian knowledge."
+  },
+  {
+    "page": 38,
+    "emoji": "⚔️",
+    "title": "Viking Age",
+    "year": "793 AD",
+    "type": "Discovery",
+    "description": "Norse Vikings explore and raid across Europe, the North Atlantic, and even North America, reshaping trade and settlement patterns."
+  },
+  {
+    "page": 39,
+    "emoji": "👑",
+    "title": "Charlemagne Unifies Europe",
+    "year": "800 AD",
+    "type": "Politics",
+    "description": "Charlemagne is crowned Holy Roman Emperor and unifies much of Western Europe, promoting literacy, Christianity, and centralized governance."
+  },
+  {
+    "page": 40,
+    "emoji": "🏰",
+    "title": "Feudal System and Medieval Society",
+    "year": "900 AD",
+    "type": "Civilization",
+    "description": "Feudalism organizes medieval European society into hierarchies of lords, knights, and serfs, shaping land ownership and political power."
+  },
+  {
+    "page": 41,
+    "emoji": "🌏",
+    "title": "Tang and Song Dynasty Innovations",
+    "year": "960 AD",
+    "type": "Innovation",
+    "description": "China's Tang and Song dynasties produce gunpowder, printing, the compass, and paper money, driving global technological progress."
+  },
+  {
+    "page": 42,
+    "emoji": "⚔️",
+    "title": "The Crusades",
+    "year": "1096 AD",
+    "type": "War",
+    "description": "European Christians launch a series of military campaigns to reclaim the Holy Land, intensifying Christian-Muslim conflict and cross-cultural exchange."
+  },
+  {
+    "page": 43,
+    "emoji": "🏹",
+    "title": "Mongol Empire",
+    "year": "1206 AD",
+    "type": "Civilization",
+    "description": "Genghis Khan unites Mongol tribes to build the largest contiguous land empire in history, connecting trade routes from China to Europe."
+  },
+  {
+    "page": 44,
+    "emoji": "📖",
+    "title": "Magna Carta",
+    "year": "1215 AD",
+    "type": "Politics",
+    "description": "English barons compel King John to sign the Magna Carta, establishing for the first time that the king is subject to the rule of law."
+  },
+  {
+    "page": 45,
+    "emoji": "🌿",
+    "title": "Black Death Pandemic",
+    "year": "1347 AD",
+    "type": "Science",
+    "description": "The bubonic plague kills one-third of Europe's population, triggering social upheaval, labor shortages, and a transformation of medieval society."
+  },
+  {
+    "page": 46,
+    "emoji": "🖨️",
+    "title": "Gutenberg's Printing Press",
+    "year": "1440 AD",
+    "type": "Innovation",
+    "description": "Johannes Gutenberg invents the movable type printing press, democratizing knowledge by making books affordable and accelerating the spread of ideas."
+  },
+  {
+    "page": 47,
+    "emoji": "🌐",
+    "title": "Columbus Reaches the Americas",
+    "year": "1492 AD",
+    "type": "Discovery",
+    "description": "Christopher Columbus lands in the Caribbean, initiating sustained contact between Europe and the Americas and forever altering world history."
+  },
+  {
+    "page": 48,
+    "emoji": "⛵",
+    "title": "Age of Exploration",
+    "year": "1500 AD",
+    "type": "Discovery",
+    "description": "European explorers like Vasco da Gama and Magellan chart sea routes around the world, connecting continents and establishing global trade empires."
+  },
+  {
+    "page": 49,
+    "emoji": "⛪",
+    "title": "Protestant Reformation",
+    "year": "1517 AD",
+    "type": "Culture",
+    "description": "Martin Luther challenges the Catholic Church, sparking the Reformation and leading to the rise of Protestant Christianity across Europe."
+  },
+  {
+    "page": 50,
+    "emoji": "🎭",
+    "title": "Renaissance and Humanism",
+    "year": "1500 AD",
+    "type": "Culture",
+    "description": "The Renaissance sweeps through Europe, reviving classical arts and sciences and placing human achievement and reason at the center of culture."
+  },
+  {
+    "page": 51,
+    "emoji": "🌞",
+    "title": "Copernican Revolution",
+    "year": "1543 AD",
+    "type": "Science",
+    "description": "Nicolaus Copernicus proposes that the Earth orbits the Sun, overturning centuries of geocentric belief and launching the Scientific Revolution."
+  },
+  {
+    "page": 52,
+    "emoji": "🔬",
+    "title": "Birth of Modern Science",
+    "year": "1609 AD",
+    "type": "Science",
+    "description": "Galileo Galilei uses the telescope to observe Jupiter's moons and confirm the heliocentric model, cementing the empirical scientific method."
+  },
+  {
+    "page": 53,
+    "emoji": "🍎",
+    "title": "Newton's Laws of Motion",
+    "year": "1687 AD",
+    "type": "Science",
+    "description": "Isaac Newton publishes Principia Mathematica, establishing the laws of motion and universal gravitation that underpin classical physics."
+  },
+  {
+    "page": 54,
+    "emoji": "🏭",
+    "title": "Industrial Revolution Begins",
+    "year": "1760 AD",
+    "type": "Innovation",
+    "description": "The Industrial Revolution begins in Britain with mechanized textile production and steam power, transforming economies and accelerating urbanization."
+  },
+  {
+    "page": 55,
+    "emoji": "🗽",
+    "title": "American Revolution",
+    "year": "1776 AD",
+    "type": "Politics",
+    "description": "The Thirteen Colonies declare independence from Britain, creating the United States and inspiring democratic revolutions around the world."
+  },
+  {
+    "page": 56,
+    "emoji": "🥐",
+    "title": "French Revolution",
+    "year": "1789 AD",
+    "type": "Politics",
+    "description": "The French Revolution overthrows the monarchy and champions liberty, equality, and fraternity, reshaping European politics and inspiring modern democracy."
+  },
+  {
+    "page": 57,
+    "emoji": "⚙️",
+    "title": "Steam Engine and Railways",
+    "year": "1804 AD",
+    "type": "Technology",
+    "description": "Richard Trevithick's steam locomotive launches the railway age, accelerating industrialization and dramatically transforming global transportation."
+  },
+  {
+    "page": 58,
+    "emoji": "🧲",
+    "title": "Electromagnetic Discoveries",
+    "year": "1831 AD",
+    "type": "Science",
+    "description": "Michael Faraday discovers electromagnetic induction, laying the groundwork for electric motors and generators that power modern civilization."
+  },
+  {
+    "page": 59,
+    "emoji": "🐒",
+    "title": "Darwin's Theory of Evolution",
+    "year": "1859 AD",
+    "type": "Science",
+    "description": "Charles Darwin publishes On the Origin of Species, introducing the theory of natural selection and revolutionizing humanity's understanding of life."
+  },
+  {
+    "page": 60,
+    "emoji": "🔗",
+    "title": "Abolition of Slavery",
+    "year": "1865 AD",
+    "type": "Politics",
+    "description": "The United States abolishes slavery after the Civil War, marking a pivotal moment in the long global struggle for human rights and equality."
+  },
+  {
+    "page": 61,
+    "emoji": "💡",
+    "title": "Edison's Electric Light Bulb",
+    "year": "1879 AD",
+    "type": "Technology",
+    "description": "Thomas Edison develops a practical incandescent light bulb, ushering in widespread electrification that transforms daily life across the world."
+  },
+  {
+    "page": 62,
+    "emoji": "📡",
+    "title": "Invention of Radio",
+    "year": "1895 AD",
+    "type": "Technology",
+    "description": "Guglielmo Marconi transmits the first radio signals, opening the era of wireless communication that connects the globe."
+  },
+  {
+    "page": 63,
+    "emoji": "✈️",
+    "title": "First Powered Flight",
+    "year": "1903 AD",
+    "type": "Innovation",
+    "description": "Orville and Wilbur Wright achieve the first powered airplane flight at Kitty Hawk, initiating the aviation age that would shrink the world."
+  },
+  {
+    "page": 64,
+    "emoji": "💥",
+    "title": "World War I",
+    "year": "1914 AD",
+    "type": "War",
+    "description": "The Great War engulfs Europe and beyond, killing millions and redrawing the world map while introducing mechanized warfare on an unprecedented scale."
+  },
+  {
+    "page": 65,
+    "emoji": "🧪",
+    "title": "Discovery of Penicillin",
+    "year": "1928 AD",
+    "type": "Science",
+    "description": "Alexander Fleming discovers penicillin, the world's first antibiotic, which would save hundreds of millions of lives in the decades to come."
+  },
+  {
+    "page": 66,
+    "emoji": "📺",
+    "title": "Invention of Television",
+    "year": "1926 AD",
+    "type": "Technology",
+    "description": "John Logie Baird demonstrates the first working television system, launching a new era of mass media and visual communication."
+  },
+  {
+    "page": 67,
+    "emoji": "🌍",
+    "title": "World War II",
+    "year": "1939 AD",
+    "type": "War",
+    "description": "The deadliest conflict in history kills over 70 million people, ends with atomic bombs in Japan, and reshapes the world's political and moral order."
+  },
+  {
+    "page": 68,
+    "emoji": "☢️",
+    "title": "Atomic Age Begins",
+    "year": "1945 AD",
+    "type": "Science",
+    "description": "The United States drops atomic bombs on Hiroshima and Nagasaki, ending WWII and inaugurating the nuclear age with its existential risks."
+  },
+  {
+    "page": 69,
+    "emoji": "🌐",
+    "title": "United Nations Founded",
+    "year": "1945 AD",
+    "type": "Politics",
+    "description": "The United Nations is established to promote international peace, security, and human rights, representing humanity's first major global governance body."
+  },
+  {
+    "page": 70,
+    "emoji": "🧬",
+    "title": "Discovery of DNA Structure",
+    "year": "1953 AD",
+    "type": "Science",
+    "description": "Watson and Crick describe the double helix structure of DNA, unlocking the molecular basis of heredity and sparking the age of molecular biology."
+  },
+  {
+    "page": 71,
+    "emoji": "🚀",
+    "title": "Sputnik and the Space Age",
+    "year": "1957 AD",
+    "type": "Technology",
+    "description": "The Soviet Union launches Sputnik 1, the first artificial satellite, igniting the Space Race and marking humanity's first steps into outer space."
+  },
+  {
+    "page": 72,
+    "emoji": "🕊️",
+    "title": "Civil Rights Movement",
+    "year": "1955 AD",
+    "type": "Politics",
+    "description": "The Civil Rights Movement in the United States, led by figures like Martin Luther King Jr., demands racial equality and inspires rights movements globally."
+  },
+  {
+    "page": 73,
+    "emoji": "🌙",
+    "title": "Moon Landing",
+    "year": "1969 AD",
+    "type": "Discovery",
+    "description": "NASA's Apollo 11 mission lands humans on the Moon for the first time, as Neil Armstrong takes humanity's most iconic step."
+  },
+  {
+    "page": 74,
+    "emoji": "♻️",
+    "title": "Environmental Movement",
+    "year": "1970 AD",
+    "type": "Culture",
+    "description": "The first Earth Day and the publication of environmental science galvanize a global movement to protect ecosystems and regulate pollution."
+  },
+  {
+    "page": 75,
+    "emoji": "💻",
+    "title": "Personal Computer Revolution",
+    "year": "1975 AD",
+    "type": "Technology",
+    "description": "Companies like Apple and Microsoft bring personal computers to homes and offices, launching the digital era and transforming how humans work and communicate."
+  },
+  {
+    "page": 76,
+    "emoji": "🧫",
+    "title": "Recombinant DNA and Biotechnology",
+    "year": "1973 AD",
+    "type": "Science",
+    "description": "Scientists develop recombinant DNA techniques, enabling the direct manipulation of genes and laying the foundation for modern biotechnology."
+  },
+  {
+    "page": 77,
+    "emoji": "🌐",
+    "title": "Invention of the Internet",
+    "year": "1983 AD",
+    "type": "Technology",
+    "description": "ARPANET adopts TCP/IP protocols, forming the foundation of the modern internet and beginning a revolution in global communication and information sharing."
+  },
+  {
+    "page": 78,
+    "emoji": "🧱",
+    "title": "Fall of the Berlin Wall",
+    "year": "1989 AD",
+    "type": "Politics",
+    "description": "The Berlin Wall falls, symbolizing the collapse of Soviet-era communism in Eastern Europe and the end of the Cold War era."
+  },
+  {
+    "page": 79,
+    "emoji": "🕸️",
+    "title": "World Wide Web",
+    "year": "1991 AD",
+    "type": "Technology",
+    "description": "Tim Berners-Lee launches the World Wide Web, transforming the internet from a specialist tool into a global information network accessible to all."
+  },
+  {
+    "page": 80,
+    "emoji": "🌍",
+    "title": "Globalization Era",
+    "year": "1995 AD",
+    "type": "Civilization",
+    "description": "The WTO is established and global trade surges, binding economies together in an interconnected system that drives growth and cross-cultural exchange."
+  },
+  {
+    "page": 81,
+    "emoji": "🐑",
+    "title": "Dolly the Sheep — First Cloning",
+    "year": "1996 AD",
+    "type": "Science",
+    "description": "Scottish scientists clone Dolly the sheep from an adult cell, proving that mammalian cloning is possible and sparking ethical debates worldwide."
+  },
+  {
+    "page": 82,
+    "emoji": "📱",
+    "title": "Mobile Phone Revolution",
+    "year": "1998 AD",
+    "type": "Technology",
+    "description": "Mobile phones become widely available to the global public, beginning a transformation in personal communication, commerce, and access to information."
+  },
+  {
+    "page": 83,
+    "emoji": "🌐",
+    "title": "Human Genome Project Completed",
+    "year": "2003 AD",
+    "type": "Science",
+    "description": "Scientists complete the sequencing of the entire human genome, opening new frontiers in medicine, genetics, and our understanding of human biology."
+  },
+  {
+    "page": 84,
+    "emoji": "🌱",
+    "title": "Climate Change Awareness",
+    "year": "2006 AD",
+    "type": "Culture",
+    "description": "Al Gore's An Inconvenient Truth and growing scientific consensus bring climate change to global public consciousness, driving environmental policy debates."
+  },
+  {
+    "page": 85,
+    "emoji": "📲",
+    "title": "Smartphone Era",
+    "year": "2007 AD",
+    "type": "Technology",
+    "description": "Apple launches the iPhone, ushering in the smartphone era and putting a powerful computer connected to the world in everyone's pocket."
+  },
+  {
+    "page": 86,
+    "emoji": "💬",
+    "title": "Rise of Social Media",
+    "year": "2008 AD",
+    "type": "Culture",
+    "description": "Platforms like Facebook, Twitter, and YouTube reach mass adoption, transforming communication, politics, and social interactions on a global scale."
+  },
+  {
+    "page": 87,
+    "emoji": "🔋",
+    "title": "Renewable Energy Revolution",
+    "year": "2010 AD",
+    "type": "Innovation",
+    "description": "Solar and wind energy costs plummet dramatically, making clean energy competitive with fossil fuels and accelerating the transition to a sustainable economy."
+  },
+  {
+    "page": 88,
+    "emoji": "🧬",
+    "title": "CRISPR Gene Editing",
+    "year": "2012 AD",
+    "type": "Science",
+    "description": "Jennifer Doudna and Emmanuelle Charpentier develop CRISPR-Cas9 as a precise gene editing tool, revolutionizing medicine, agriculture, and biology."
+  },
+  {
+    "page": 89,
+    "emoji": "🤖",
+    "title": "Artificial Intelligence Breakthroughs",
+    "year": "2012 AD",
+    "type": "Technology",
+    "description": "Deep learning systems like AlexNet dramatically outperform previous AI in image recognition, igniting a new era of machine learning and artificial intelligence."
+  },
+  {
+    "page": 90,
+    "emoji": "🌊",
+    "title": "Paris Climate Agreement",
+    "year": "2015 AD",
+    "type": "Politics",
+    "description": "196 nations sign the Paris Agreement, committing to limiting global warming and representing humanity's most ambitious collective response to climate change."
+  },
+  {
+    "page": 91,
+    "emoji": "🔭",
+    "title": "Detection of Gravitational Waves",
+    "year": "2015 AD",
+    "type": "Science",
+    "description": "LIGO detects gravitational waves for the first time, confirming Einstein's century-old prediction and opening a new window on the universe."
+  },
+  {
+    "page": 92,
+    "emoji": "🦠",
+    "title": "COVID-19 Global Pandemic",
+    "year": "2020 AD",
+    "type": "Science",
+    "description": "The COVID-19 pandemic spreads worldwide, killing millions and profoundly disrupting society while accelerating mRNA vaccine technology and digital transformation."
+  },
+  {
+    "page": 93,
+    "emoji": "💉",
+    "title": "mRNA Vaccine Breakthrough",
+    "year": "2021 AD",
+    "type": "Science",
+    "description": "mRNA vaccines against COVID-19 are developed at record speed and deployed globally, proving a transformative new platform for medicine and infectious disease."
+  },
+  {
+    "page": 94,
+    "emoji": "🌌",
+    "title": "James Webb Space Telescope",
+    "year": "2022 AD",
+    "type": "Discovery",
+    "description": "The James Webb Space Telescope delivers unprecedented images of the early universe, exoplanet atmospheres, and stellar nurseries, expanding cosmic knowledge."
+  },
+  {
+    "page": 95,
+    "emoji": "🧠",
+    "title": "Generative AI and Large Language Models",
+    "year": "2023 AD",
+    "type": "Technology",
+    "description": "Large language models like GPT-4 and Claude reach mainstream use, enabling powerful conversational AI and transforming how humans interact with information."
+  },
+  {
+    "page": 96,
+    "emoji": "🚗",
+    "title": "Autonomous Vehicles and Smart Cities",
+    "year": "2024 AD",
+    "type": "Innovation",
+    "description": "Self-driving vehicles and AI-integrated urban infrastructure begin reshaping mobility, reducing accidents, and building the foundation of smart cities worldwide."
+  },
+  {
+    "page": 97,
+    "emoji": "🔬",
+    "title": "Quantum Computing Milestones",
+    "year": "2025 AD",
+    "type": "Technology",
+    "description": "Quantum computers achieve practical advantages over classical systems in drug discovery and cryptography, opening a new era of computational power."
+  },
+  {
+    "page": 98,
+    "emoji": "🚀",
+    "title": "Crewed Mars Missions",
+    "year": "2030s AD",
+    "type": "Discovery",
+    "description": "Humanity prepares and launches the first crewed missions to Mars, extending our species beyond Earth and beginning an era of interplanetary civilization."
+  },
+  {
+    "page": 99,
+    "emoji": "🧬",
+    "title": "Personalized Medicine and Longevity Science",
+    "year": "2040s AD",
+    "type": "Science",
+    "description": "Advances in genomics, AI diagnostics, and cellular reprogramming bring highly personalized medicine and the potential to dramatically extend human lifespan."
+  },
+  {
+    "page": 100,
+    "emoji": "🌟",
+    "title": "The Age of Abundance",
+    "year": "Future",
+    "type": "Civilization",
+    "description": "Clean energy, AI automation, space colonization, and biotechnology converge to create an era where humanity moves beyond scarcity toward a multi-planetary future."
+  }
+]
